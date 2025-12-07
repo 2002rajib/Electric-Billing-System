@@ -1,0 +1,4 @@
+Meter No	Customer Name	  Used Unit		Net Bill
+01		Rajib		    95.0		629.85
+02		raju		    855.0		11337.3
+100		dipu		    20.0		87.0
